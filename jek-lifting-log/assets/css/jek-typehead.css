@@ -1,0 +1,182 @@
+/* ---------------------------------------------------------
+   TYPEAHEAD + MODAL STYLES  
+   Matches your ShadCN-style table + inputs + buttons
+----------------------------------------------------------*/
+
+/* ===== MODAL BACKDROP ===== */
+.jek-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    z-index: 9999;
+}
+
+.hidden,
+.jek-hidden {
+    display: none !important;
+}
+
+/* ===== MODAL CONTENT ===== */
+.jek-modal-content {
+    background: #ffffff;
+    width: 95%;
+    max-width: 480px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== HEADER ===== */
+.jek-modal-header {
+    display: flex;
+    padding: 12px;
+    gap: 8px;
+    border-bottom: 1px solid #e5e5e5;
+    background: #fafafa;
+}
+
+#jek-search-input {
+    flex: 1;
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 1px solid #d4d4d4;
+    border-radius: 8px;
+    outline: none;
+}
+
+#jek-search-input:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 2px rgba(79,70,229,0.15);
+}
+
+#jek-modal-close {
+    background: #ef4444;
+    border: none;
+    color: white;
+    padding: 10px 14px;
+    font-size: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#jek-modal-close:hover {
+    background: #dc2626;
+}
+
+/* ===== RESULTS LIST ===== */
+.jek-results {
+    max-height: 400px;
+    overflow-y: auto;
+    background: #fff;
+}
+
+.jek-result-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    cursor: pointer;
+    border-bottom: 1px solid #f1f1f1;
+    transition: background 0.15s ease;
+}
+
+.jek-result-item:hover {
+    background: #f9fafb;
+}
+
+/* Thumbnail */
+.jek-result-item img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 6px;
+    background: #e5e5e5;
+}
+
+/* Title */
+.jek-result-title {
+    font-size: 15px;
+    font-weight: 500;
+    color: #111;
+}
+
+/* ===== FOOTER ===== */
+.jek-modal-footer {
+    padding: 12px;
+    text-align: center;
+    border-top: 1px solid #e5e5e5;
+    background: #fafafa;
+}
+
+#jek-create-new-workout {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#jek-create-new-workout:hover {
+    background: #4338ca;
+}
+
+/* ---------------------------------------------------------
+   TYPEAHEAD INPUT INSIDE THE TABLE
+----------------------------------------------------------*/
+
+.jek-typeahead-wrapper {
+    position: relative;
+}
+
+.jek-typeahead-input {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #d4d4d4;
+    font-size: 14px;
+}
+
+.jek-typeahead-input:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 2px rgba(79,70,229,0.15);
+}
+
+/* Results dropdown under table input */
+.jek-typeahead-results {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    border-radius: 6px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    margin-top: 4px;
+    z-index: 50;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.jek-typeahead-item {
+    padding: 10px 12px;
+    cursor: pointer;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.jek-typeahead-item:hover {
+    background: #f3f4f6;
+}
+
+.jek-typeahead-empty {
+    padding: 12px;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+}
